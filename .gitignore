@@ -1,0 +1,20 @@
+# Backend
+backend/target/
+backend/maven/
+backend/*.mv.db
+backend/*.trace.db
+backend/forestdb.*
+backend/data/
+backend/maven_log.txt
+backend/startup_err.txt
+backend/maven.zip
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.class
